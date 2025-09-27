@@ -1,0 +1,2 @@
+- Simulated a brute force attack in a Windows environment using exported Sysmon and Security logs; analyzed data with Python to identify source IPs and suspicious process trees.
+- Wrote an incident response report with IoCs and remediation steps; created a reproducible analysis script to demonstrate end-to-end SOC workflow.

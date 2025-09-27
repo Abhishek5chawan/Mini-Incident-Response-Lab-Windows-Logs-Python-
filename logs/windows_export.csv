@@ -1,0 +1,5 @@
+timestamp,logname,eventid,message
+2025-09-19T09:01:02Z,Security,4625,User:guest,IP:203.0.113.45,Info: Bad password
+2025-09-19T09:01:05Z,Security,4625,User:guest,IP:203.0.113.45,Info: Bad password
+2025-09-19T09:01:07Z,Security,4625,User:guest,IP:203.0.113.45,Info: Bad password
+2025-09-19T09:05:10Z,Sysmon,1,ProcessCreate,User:seclab,Process:cmd.exe Parent:powershell.exe
